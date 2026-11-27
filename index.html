@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sorry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. ENVELOPE + LETTER -->
+<section class="screen active" id="envelope">
+  <div class="stage" id="stage">
+    <div class="env-back"></div>
+    <div class="letter">
+      <!-- ====== YAHAN APNA LETTER LIKHO ====== -->
+      <p>Plzz baby 🍼 maf karo doo 🥺i  know ki meine bhaut hurt Kiya and mere ko vo chiz nhi karni chahiye thi 🥲 🥲
+Pata h aap hostel me aagya ho and muze bhaut acha lag raha h bcz ap khush lagne lage ho 🫣 and enjoy kar rahe ho 😁
+Yaad h phele din aapko akela akela feel ho raha tha
+Muze bi fikar ho rahi thi  🥲 and tum naraz hoti ho ,to muze bi bura lagta h tum khush hoti ho me bi kuch ho jate hu 😁
+And sacchi yrr me tumse bate kiye bina  nhi reh sakta
+I don't know🥲🥲 ki mera dimag nhi chalta na mera kissi chize me man lgata h jb aap udas ya mere pe gussa hote h 😭😭
+Sorry plzz 😭 maaf karo do ( apka baccha hu naaa🥺💝)</p>
+      <!-- ====== LETTER KHATAM ====== -->
+    </div>
+    <div class="env-front"></div>
+    <div class="flap"></div>
+    <div class="seal">♥</div>
+  </div>
+  <button id="openBtn">Open envelope</button>
+  <button id="letterNext" class="hidden">Next</button>
+</section>
+
+<!-- 2. PHOTOS (har photo alag page par) -->
+<section class="screen" id="photo1">
+  <img class="float-img" src="images/img1.jpg.jpeg" alt="Photo 1">
+  <button data-next="photo2">Next</button>
+</section>
+
+<section class="screen" id="photo2">
+  <img class="float-img" src="images/img2.jpg.jpeg" alt="Photo 2">
+  <button data-next="photo3">Next</button>
+</section>
+
+<section class="screen" id="photo3">
+  <img class="float-img" src="images/img3.jpg.jpeg" alt="Photo 3">
+  <button data-next="photo4">Next</button>
+</section>
+
+<section class="screen" id="photo4">
+  <img class="float-img" src="images/img4.jpg.jpeg" alt="Photo 4">
+  <button data-next="video1">Next</button>
+</section>
+
+<!-- 3. VIDEO 1 -->
+<section class="screen" id="video1">
+  <video id="v1" src="videos/video1.mp4.mp4" playsinline preload="metadata"></video>
+  <div class="row">
+    <button class="ghost" data-play="v1">Play</button>
+    <button data-next="video2">Next</button>
+  </div>
+</section>
+
+<!-- 4. VIDEO 2 -->
+<section class="screen" id="video2">
+  <video id="v2" src="videos/video2.mp4.mp4" playsinline preload="metadata"></video>
+  <div class="row">
+    <button class="ghost" data-play="v2">Play</button>
+    <button data-next="question">Next</button>
+  </div>
+</section>
+
+<!-- 5. IMAGE + 2 OPTIONS -->
+<section class="screen" id="question">
+  <img class="float-img" src="images/img5.jpg.jpeg" alt="Photo 5">
+  <div class="btns">
+    <button id="yesBtn">Ha kar diya</button>
+    <button id="noBtn" class="ghost">Abhi bhi nahi kiya</button>
+  </div>
+</section>
+
+<!-- 6. FINAL IMAGE (Next nahi hai) -->
+<section class="screen" id="final">
+  <img class="float-img" src="images/img6.jpg.jpeg" alt="Photo 6">
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
